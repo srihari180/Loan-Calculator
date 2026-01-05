@@ -1,9 +1,5 @@
 # Privacy Policy for Loan Calculator
 
-**Effective date:** [Date]
-
-[Your Name/Your Company Name] ("us", "we", or "our") operates the Loan Calculator mobile application (the "Service").
-
 This page informs you of our policies regarding the collection, use, and disclosure of personal data when you use our Service and the choices you have associated with that data.
 
 ## Information Collection and Use
@@ -34,5 +30,5 @@ You are advised to review this Privacy Policy periodically for any changes. Chan
 
 If you have any questions about this Privacy Policy, please contact us:
 
-*   By email: [Your Email Address]
-*   By visiting this page on our website: [Link to your website's privacy policy page, if you have one]
+*   By email: srihari180@live.com
+
